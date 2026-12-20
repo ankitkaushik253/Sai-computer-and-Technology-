@@ -1,0 +1,62 @@
+<resources>
+    <string name="app_name">Sai Computers &amp; Technology</string>
+    <string name="brand_full">Sai Computers &amp; Technology</string>
+    <string name="brand_tagline">Jobs • CSC Services • Mobile &amp; Tech</string>
+
+    <string name="nav_home">Home</string>
+    <string name="nav_jobs">Jobs</string>
+    <string name="nav_csc">CSC Hub</string>
+    <string name="nav_tech">Tech &amp; Gear</string>
+
+    <string name="audience_all">All</string>
+    <string name="audience_customer">Customer</string>
+    <string name="audience_csc">CSC VLE</string>
+
+    <string name="action_search">Search</string>
+    <string name="action_saved">Saved</string>
+    <string name="action_share">Share</string>
+    <string name="action_bookmark">Bookmark</string>
+    <string name="action_bookmarked">Saved</string>
+    <string name="action_copy">Copy</string>
+    <string name="action_close">Close</string>
+    <string name="action_back">Back</string>
+    <string name="action_view_all">View all</string>
+    <string name="action_subscribe">Subscribe</string>
+    <string name="action_clear_search">Clear search</string>
+    <string name="action_request_service">Log Service Request</string>
+
+    <string name="cd_brand_logo">Sai Computers logo</string>
+    <string name="cd_hero_banner">Sai Computers digital service center banner</string>
+    <string name="cd_csc_banner">Digital citizen e-governance services illustration</string>
+    <string name="cd_tech_news_cover">Weekly technology newsletter desk</string>
+    <string name="cd_products_cover">Computer and CSC center hardware gear</string>
+    <string name="cd_toggle_theme">Toggle color theme</string>
+
+    <string name="search_hint_home">Search jobs, CSC services, tech news…</string>
+    <string name="search_hint_jobs">Search job titles, dept, or city…</string>
+    <string name="search_hint_csc">Search Aadhaar, PAN, Ayushman, fees…</string>
+    <string name="search_hint_tech">Search news, accessories, laptops…</string>
+
+    <string name="empty_saved_title">Nothing saved yet</string>
+    <string name="empty_saved_subtitle">Bookmark jobs, CSC checklists, newsletters, or hardware products for quick offline access.</string>
+    <string name="empty_requests_title">No service requests logged</string>
+    <string name="empty_requests_subtitle">Log a customer inquiry or CSC token from any service screen to track it locally.</string>
+    <string name="empty_search_title">No matching results</string>
+    <string name="empty_search_subtitle">Try clearing filters or searching with a shorter keyword.</string>
+
+    <string name="newsletter_title">Sai Weekly Tech Brief</string>
+    <string name="newsletter_subtitle">Fresh job alerts, CSC circulars, cyber-cafe tips, and hardware deals — delivered offline-ready every Monday.</string>
+    <string name="newsletter_email_hint">Email or WhatsApp number</string>
+    <string name="newsletter_subscribed">Subscribed to Sai Weekly Brief</string>
+    <string name="newsletter_validation_error">Enter a valid email address or 10-digit mobile number.</string>
+
+    <string name="request_sheet_title">Log Service Request</string>
+    <string name="request_name_hint">Customer / Applicant name</string>
+    <string name="request_phone_hint">Mobile number (10 digits)</string>
+    <string name="request_notes_hint">Document notes or urgency (optional)</string>
+    <string name="request_submit">Save Local Request</string>
+    <string name="request_saved_toast">Service request logged with token %1$s</string>
+    <string name="copied_toast">Copied to clipboard</string>
+
+    <string name="notice_local_data">Directory &amp; requests are stored offline on this device. Always verify official portals before submitting applications.</string>
+</resources>

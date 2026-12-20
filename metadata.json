@@ -1,0 +1,6 @@
+{
+  "name": "Sai Computers & Technology",
+  "description": "Jobs, weekly tech newsletter, product news, mobile accessories offers, and CSC digital service updates for customers and VLE operators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
